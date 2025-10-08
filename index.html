@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="estilos/global.css">
+    <link rel="stylesheet" href="estilos/home.css">
     <title>A Tecnologia Transforma Mundos.</title>
     <link rel="icon" type="image/x-icon"  href="img/favicon_uninassau.ico" >
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,10 +15,30 @@
     <header>
         <nav class="nav1">
             <ul class="ul-nav">
-                <li class="navs li1"><a href="index.html">Ínicio</a></li>
-                <li class="navs li2"><a href="#">Conteúdos</a></li>
-                <li class="navs li3"><a href="programacao.html">Programação</a></li>
-                <li class="navs li4"><a href="criadores.html">Criadores</a></li>
+                <li class="navs li1"><a href="index.html">Início</a></li>
+                <li class="navs li2 dropdown">
+                    <a href="#">Conteúdos</a>
+                    <div class="dropdown-content">
+                        <ul class="dropdown-column">
+                            <li><a href="programacao.html">Programação</a></li>
+                            <li><a href="redes-sociais.html">Redes Sociais</a></li>
+                            <li><a href="design.html">Design</a></li>
+                        </ul>
+                        <ul class="dropdown-column">
+                            <li><a href="e-commerce.html">E-Commerce</a></li>
+                            <li><a href="direito.html">Direito</a></li>
+                        </ul>
+                    </div>
+                <li class="navs li4 dropdown">
+                    <a href="#">Ensino Básico</a>
+                    <div class="dropdown-content">
+                        <ul class="dropdown-column">
+                            <li><a href="#">Análise e Discussão</a></li>
+                            <li><a href="graficos.html">Gráficos</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="navs li3"><a href="criadores.html">Quem somos</a></li>
             </ul>
         </nav>
     </header>
@@ -28,7 +49,7 @@
             <div class="slider-container">
                 <div class="cards slider-track">
                     <div class="card card1">
-                        <a href="programacao.html" class="card-image-link"><img src="img/Programação.jpg" alt="imagem1"></a>
+                        <a href="programacao.html" class="card-image-link"><img src="img/Programação.jpg" alt="Foto de linhas de codigos, mostrando a programação."></a>
                         <div class="card-content">
                             <h1>Programação</h1>
                             <p>Por trás de cada app e game, existe um código. Entenda como funciona a área que constrói o nosso mundo digital, linha por linha.</p>
@@ -36,7 +57,7 @@
                         <a href="programacao.html" class="card-button-link"><button class="btn">Acessar</button></a>
                     </div>
                     <div class="card card2">
-                        <a href="redes-sociais.html" class="card-image-link"><img src="img/RedesSociais.jpg" alt="imagem2"></a>
+                        <a href="redes-sociais.html" class="card-image-link"><img src="img/RedesSociais.jpg" alt="Foto de um celular com ícones de redes sociais na tela"></a>
                         <div class="card-content">
                             <h1>Redes Sociais</h1>
                             <p>Conectam o mundo e criam desafios. Explore o poder, os riscos e o futuro das redes sociais.</p>
@@ -44,7 +65,7 @@
                         <a href="redes-sociais.html" class="card-button-link"><button class="btn">Acessar</button></a>
                     </div>
                     <div class="card card3">
-                        <a href="design.html" class="card-image-link"><img src="img/design.jpg" alt="imagem3"></a>
+                        <a href="design.html" class="card-image-link"><img src="img/design.jpg" alt="Foto de um computador com aplicativos de designs abertos"></a>
                         <div class="card-content">
                             <h1>Design</h1>
                             <p>Mais que aparência. Veja como o design (UI/UX) cria aplicativos e sites que as pessoas realmente amam usar.</p>
@@ -52,7 +73,7 @@
                         <a href="design.html" class="card-button-link"><button class="btn">Acessar</button></a>
                     </div>
                     <div class="card card4">
-                        <a href="e-commerce.html" class="card-image-link"><img src="img/E-Commerce.jpg" alt="imagem4"></a>
+                        <a href="e-commerce.html" class="card-image-link"><img src="img/E-Commerce.jpg" alt="Foto de um celular com um site de compras abertos"></a>
                         <div class="card-content">
                             <h1>E-Commerce</h1>
                             <p>Comprou algo online hoje? Descubra a incrível tecnologia e as oportunidades de carreira que existem por trás de cada clique.</p>
@@ -60,7 +81,7 @@
                         <a href="e-commerce.html" class="card-button-link"><button class="btn">Acessar</button></a>
                     </div>
                     <div class="card card5">
-                        <a href="direito.html" class="card-image-link"><img src="img/Direito.jpg" alt="imagem5"></a>
+                        <a href="direito.html" class="card-image-link"><img src="img/Direito.jpg" alt="Foto de uma pessoa assinando seu nome em um documento"></a>
                         <div class="card-content">
                             <h1>Direito</h1>
                             <p>Conheça conceitos como a Legal Tech, Direito Digital e LawTech. Venha entender como a tecnologia é utilizada no mundo das leis.</p>
@@ -78,7 +99,7 @@
             <div class="footer-column">
                 <h4>Sobre o Projeto</h4>
                 <p>
-                    Desenvolvido por: Bruno Rafael, Victor Hugo, Emily Graziely, Chayenne Laiza e Janiele Alessandra.
+                    Desenvolvido por: Bruno Rafael, Luiz Gustavo, Victor Hugo, Emily Graziele, Chayenne Laiza e Janiele Alessandra.
                 </p>
                 <p class="academic-context">
                     Projeto acadêmico para a disciplina de Web Coding da Turma do 2° Périodo da UNINASSAU - Maceió, Englobado na oficina de Atividades Interdisciplinares Extensivas.
@@ -87,12 +108,19 @@
 
             <div class="footer-column">
                 <h4>Navegação</h4>
-                <ul class="footer-nav">
-                    <li><a href="index.html">Ínicio</a></li>
-                    <li><a href="programacao.html">Programação</a></li>
-                    <li><a href="criadores.html">Criadores</a></li>
-                    <li><a href="#">Conteúdos</a></li>
-                </ul>
+                <div class="footer-nav-container">
+                    <ul class="footer-nav-column">
+                        <li><a href="index.html">Ínicio</a></li>
+                        <li><a href="criadores.html">Criadores</a></li>
+                    </ul>
+                    <ul class="footer-nav-column">
+                        <li><a href="programacao.html">Programação</a></li>
+                        <li><a href="redes-sociais.html">Redes Sociais</a></li>
+                        <li><a href="design.html">Design</a></li>
+                        <li><a href="e-commerce.html">E-Commerce</a></li>
+                        <li><a href="direito.html">Direito</a></li>
+                    </ul>
+                </div>
             </div>
         </div>
 
@@ -103,3 +131,4 @@
     <script src="script.js"></script>
 </body>
 </html>
+
